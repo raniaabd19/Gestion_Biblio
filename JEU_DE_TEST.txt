@@ -1,0 +1,78 @@
+                                JEU DE TEST — SYSTÈME DE GESTION DE BIBLIOTHÈQUE
+
+  Test 1 : Affichage des livres
+Action :
+- Lancer l’application
+- Choisir 2 (Afficher tous les livres)
+Résultat attendu :
+- La liste des livres existants s’affiche avec leur disponibilité
+
+  Test 2 : Ajout d’un livre
+Action :
+- Choisir 1 (Ajouter un livre)
+- Entrer :
+  Titre : Les Miserables
+  Auteur : Victor Hugo
+  ISBN : 1
+  Année : 1862
+Résultat attendu :
+- Message “Livre ajouté”
+- Le livre apparaît dans la liste
+
+  Test 3 : Recherche d’un livre par auteur
+Action :
+- Choisir 3 (Rechercher un livre)
+- Choisir 2 (Auteur)
+- Entrer : Moliere
+Résultat attendu :
+- Les livres de Moliere s’affichent
+
+  Test 4 : Ajout d’un adhérent
+Action :
+- Choisir 5 (Ajouter un adhérent)
+- Entrer :
+  ID : 2300524
+  Nom : Abdellaoui
+  Prénom : Rania
+Résultat attendu :
+- L’adhérent est ajouté et affiché dans la liste
+
+  Test 5 : Emprunt d’un livre
+Action :
+- Choisir 7 (Emprunter un livre)
+- ID adhérent : 2300525
+- ISBN du livre : 2
+Résultat attendu :
+- Message de succès
+- Le livre devient indisponible
+
+  Test 6 : Limite d’emprunts
+Action :
+- Emprunter 3 livres avec le même adhérent
+- Tenter un 4e emprunt
+Résultat attendu :
+- Emprunt refusé (limite atteinte)
+
+  Test 7 : Historique des emprunts
+Action :
+- Choisir 9
+- ID adhérent : 2300525
+Résultat attendu :
+- La liste des emprunts de l’adhérent s’affiche
+
+  Test 8 : Retour d’un livre
+Action :
+- Choisir 8 (Retourner un livre)
+- ID adhérent : 2300525
+- ISBN : 2
+Résultat attendu :
+- Message “Retour effectué”
+- Le livre redevient disponible
+
+      Test 9 : Persistance des données (BONUS)
+Action :
+- Quitter l’application (0)
+- Relancer l’application
+- Choisir 2 et 6
+Résultat attendu :
+- Les livres et adhérents précédemment ajoutés sont toujours présents
